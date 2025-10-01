@@ -1,0 +1,116 @@
+@charset "UTF-8";
+/* viewExpenses.css */
+
+/* Body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 10px;
+    margin: 0;
+    color: black;
+}
+
+/* Heading */
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: 500;
+    margin-right: 10px;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #357a38;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1000px;
+    background-color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+td {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Zebra striping */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Small text */
+.small {
+    font-size: 0.85em;
+    color: #999;
+}
+
+/* Buttons inside table */
+td a {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+td a:hover {
+    opacity: 0.8;
+}
+
+td a:first-child {
+    background-color: #2196F3;
+    color: white;
+}
+
+td a:last-child {
+    background-color: #f44336;
+    color: white;
+}
+
+/* Total expense */
+h3 {
+    margin-top: 20px;
+    color: #333;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    table, th, td {
+        font-size: 12px;
+    }
+    th, td {
+        padding: 10px;
+    }
+}
